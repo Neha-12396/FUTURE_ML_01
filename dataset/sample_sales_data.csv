@@ -1,0 +1,65 @@
+Date,Product,Sales,Revenue,Quantity,Category,Region
+2025-01-01,Laptop,95,85500,19,Electronics,North
+2025-01-02,Phone,120,72000,24,Electronics,South
+2025-01-03,Tablet,76,30400,19,Electronics,East
+2025-01-04,Headphones,140,21000,70,Accessories,West
+2025-01-05,Monitor,88,44000,22,Electronics,North
+2025-01-06,Office Chair,66,33000,11,Furniture,South
+2025-01-07,Printer,58,29000,10,Office Supplies,East
+2025-01-08,Desk Lamp,112,16800,56,Accessories,West
+2025-02-01,Laptop,108,97200,21,Electronics,North
+2025-02-02,Phone,138,82800,28,Electronics,South
+2025-02-03,Tablet,90,36000,23,Electronics,East
+2025-02-04,Headphones,160,24000,80,Accessories,West
+2025-02-05,Monitor,101,50500,25,Electronics,North
+2025-02-06,Office Chair,73,36500,12,Furniture,South
+2025-02-07,Printer,64,32000,11,Office Supplies,East
+2025-02-08,Desk Lamp,125,18750,62,Accessories,West
+2025-03-01,Laptop,122,109800,24,Electronics,North
+2025-03-02,Phone,150,90000,30,Electronics,South
+2025-03-03,Tablet,96,38400,24,Electronics,East
+2025-03-04,Headphones,172,25800,86,Accessories,West
+2025-03-05,Monitor,112,56000,28,Electronics,North
+2025-03-06,Office Chair,81,40500,14,Furniture,South
+2025-03-07,Printer,71,35500,12,Office Supplies,East
+2025-03-08,Desk Lamp,132,19800,66,Accessories,West
+2025-04-01,Laptop,118,106200,23,Electronics,North
+2025-04-02,Phone,158,94800,31,Electronics,South
+2025-04-03,Tablet,103,41200,26,Electronics,East
+2025-04-04,Headphones,180,27000,90,Accessories,West
+2025-04-05,Monitor,119,59500,29,Electronics,North
+2025-04-06,Office Chair,88,44000,15,Furniture,South
+2025-04-07,Printer,78,39000,13,Office Supplies,East
+2025-04-08,Desk Lamp,146,21900,73,Accessories,West
+2025-05-01,Laptop,136,122400,27,Electronics,North
+2025-05-02,Phone,166,99600,33,Electronics,South
+2025-05-03,Tablet,111,44400,28,Electronics,East
+2025-05-04,Headphones,195,29250,97,Accessories,West
+2025-05-05,Monitor,128,64000,32,Electronics,North
+2025-05-06,Office Chair,94,47000,16,Furniture,South
+2025-05-07,Printer,85,42500,14,Office Supplies,East
+2025-05-08,Desk Lamp,154,23100,77,Accessories,West
+2025-06-01,Laptop,142,127800,28,Electronics,North
+2025-06-02,Phone,174,104400,35,Electronics,South
+2025-06-03,Tablet,118,47200,30,Electronics,East
+2025-06-04,Headphones,205,30750,102,Accessories,West
+2025-06-05,Monitor,134,67000,33,Electronics,North
+2025-06-06,Office Chair,101,50500,17,Furniture,South
+2025-06-07,Printer,91,45500,15,Office Supplies,East
+2025-06-08,Desk Lamp,166,24900,83,Accessories,West
+2025-07-01,Laptop,151,135900,30,Electronics,North
+2025-07-02,Phone,188,112800,38,Electronics,South
+2025-07-03,Tablet,124,49600,31,Electronics,East
+2025-07-04,Headphones,218,32700,109,Accessories,West
+2025-07-05,Monitor,139,69500,35,Electronics,North
+2025-07-06,Office Chair,108,54000,18,Furniture,South
+2025-07-07,Printer,96,48000,16,Office Supplies,East
+2025-07-08,Desk Lamp,178,26700,89,Accessories,West
+2025-08-01,Laptop,159,143100,32,Electronics,North
+2025-08-02,Phone,201,120600,40,Electronics,South
+2025-08-03,Tablet,133,53200,33,Electronics,East
+2025-08-04,Headphones,230,34500,115,Accessories,West
+2025-08-05,Monitor,148,74000,37,Electronics,North
+2025-08-06,Office Chair,116,58000,19,Furniture,South
+2025-08-07,Printer,104,52000,17,Office Supplies,East
+2025-08-08,Desk Lamp,190,28500,95,Accessories,West
